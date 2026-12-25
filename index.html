@@ -2,21 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Photo Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
   <link rel="stylesheet" href="gallery.css">
   <script src="gallery.js"></script>
 </head>
-<body>
+<body onload="addTabFocus()">
+  <main>
+    <h1>Accessible Interactive Photo Gallery</h1>
 
-  <div id="image">
-    Hover over an image below to display here.
-  </div>
+    <div id="image">
+      Hover over an image below to display here.
+    </div>
 
-  <img class="preview" alt="Golden Sunset over the Mountains" src="images/pic1.svg" onmouseover="upDate(this)" onmouseout="unDo()">
+    <div class="gallery">
+      <img class="preview" alt="Golden sunset over purple mountains" src="images/pic1.svg"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
 
-  <img class="preview" alt="Calm Blue Ocean Waves" src="images/pic2.svg" onmouseover="upDate(this)" onmouseout="unDo()">
+      <img class="preview" alt="Calm blue ocean waves under a bright sky" src="images/pic2.svg"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
 
-  <img class="preview" alt="Emerald Pine Forest" src="images/pic3.svg" onmouseover="upDate(this)" onmouseout="unDo()">
+      <img class="preview" alt="Emerald pine trees in a quiet forest" src="images/pic3.svg"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
 
+      <img class="preview" alt="Starry night sky with a full moon over mountains" src="images/pic4.svg"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" alt="Warm pastel horizon with a soft coral sun" src="images/pic5.svg"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" alt="Minimalist desert sunset with warm geometric rings" src="images/pic6.svg"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
 </body>
 </html>
